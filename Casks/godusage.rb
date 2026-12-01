@@ -1,6 +1,6 @@
 cask "godusage" do
-  version "1.12.0"
-  sha256 "509caa1f0c0fc9b051d90a6e741313d5f911bc8044e049f3749a59a42ca60d28"
+  version "1.12.1"
+  sha256 "b536dc6d207d4020e0cb619fd300a6771cbeafe4043d5aa382b855585d1a16cb"
 
   url "https://github.com/federico-app/godusage/releases/download/v#{version}/GodUsage-#{version}.dmg"
   name "GodUsage"
